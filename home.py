@@ -7,4 +7,6 @@ items = [("Disease prediction","Symptoms to likely conditions (Random Forest).")
 for col,(t,s) in zip(st.columns(4), items):
     with col.container(border=True): st.subheader(t); st.write(s)
 st.subheader("About and contact")
-st.write("College final-year project. Add your name and email here. Results come from small public datasets and must not guide medical decisions.")
+st.write("College final-year project developed by **Bathini Shravya**.")
+st.write("Department of Computer Science and Engineering, Malla Reddy Engineering College for Women, Hyderabad.")
+st.write("Email: bathinishravyagoud@gmail.com")
