@@ -1,0 +1,10 @@
+faiss-cpu
+joblib
+matplotlib
+numpy
+pandas
+plotly
+pypdf
+pytest
+scikit-learn
+streamlit
